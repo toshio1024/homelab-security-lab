@@ -10,7 +10,14 @@
   
   gh auth login
   
- **Sceglie SSH 
+ **Sceglie SSH , cosa succede nel concreto**
+
+  Generazione/Rilevamento delle chiavi: gh auth login controllerà se hai già una 
+                                        chiave SSH sul tuo dispositivo Linux.
+
+ [Generare una chiave e configurare manualmente una chiave SSH](./ssh)
+
+ 
  
 
  
