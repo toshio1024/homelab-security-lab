@@ -17,14 +17,15 @@
 
  [Generare una chiave e configurare manualmente una chiave SSH](./ssh.md#genera-una-chiave-e-configurare-manualmente-una-chiave-ssh)
 
--Controllare che il collegamento sia avvenuto con successo
+- Controllare che il collegamento sia avvenuto con successo
 
    **ssh -T git@github.com**
  
 - Configurare l'identità locale
 
 **git config --global use.name "username"**
-   **git config --global use.email "tua-email@esempio.com"**
+
+**git config --global use.email "tua-email@esempio.com"**
 
 - Collegarsi a github browser dal terminale 
 
@@ -33,8 +34,11 @@
 - Caricare tutto su github
 
   **git status**
+
     **git add .**
+
     **git commit -m "Aggiunta cartella progetti e primo laboratorio"**
+
     **git push**
 
 - Aggiungere solo una cartella specifica
@@ -49,7 +53,7 @@
 
   3. Aggiungere piu file o cartelle specifici insieme.
 
-     **git add README.md progretti/01-firewall.md
+     **git add README.md progretti/01-firewall.md**
 
     
  
