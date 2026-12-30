@@ -45,11 +45,11 @@ Il sistema ti farà tre domande:
 
  3.Conferma passphrase : Ripeti la password e premi Invio.
 
- **Ora avrai due fie: id_ed25519(la tua chiave privata ,da non condividere mai) e id_ed25519.pub (la chiave publica).
+ **Ora avrai due fie: id_ed25519(la tua chiave privata ,da non condividere mai) e id_ed25519.pub (la chiave publica).**
 
  -- Creare una nuova chiave con un nome diverso
 
- **ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519_email -C "tua.email@esempio.com"
+ **ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519_email -C "tua.email@esempio.com"**
 
  -- Cambiare l'etichetta della chiave()
 

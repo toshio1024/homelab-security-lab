@@ -1,5 +1,5 @@
 
-## Installa Git e GitHUub CLI su Linux
+## Installa Git e GitHub CLI su Linux
 
 - Apri il terminale e installa i pacchetti necessari(Ubuntu/Debian)
    
@@ -21,14 +21,37 @@
 
    **ssh -T git@github.com**
  
--- Impostare nome e email prima di poter impostare il tuo salvataggio
+-- Configurare l'identità locale
 
 ** git config --global use.name "username"
    git config --global use.email "tua-email@esempio.com"**
 
--- Colegarsia github browser dal terminale 
+-- Collegarsi a github browser dal terminale 
 
   **gh repo view --web**
+
+-- Caricare tutto su github
+
+  **git status
+    git add .
+    git commit -m "Aggiunta cartella progetti e primo laboratorio"
+    git push**
+
+-- Aggiungere solo una cartella specifica
+  
+  1. Aggiungere una sola cartella.
+     
+     **git add progetti/**
+
+  2. Aggiungere un singolo file specifico.
+
+       **git add progetti/01-firewall.md**
+
+  3. Aggiungere piu file o cartelle specifici insieme.
+
+     **git add README.md progretti/01-firewall.md
+
+    
  
 
 
