@@ -4,8 +4,8 @@ Il Protocollo SSH è un protocollo di rete (livello applicativo, di solito su po
 
 ## A cosa serve
 - Gestione remota : aprire una shell per eseguire comandi ,configurare server o controllare file.
--- Trasferimento file: spostare archivi in sicurezza (es.tramite strumenti basati su ssh come SFTP/SCP).
--- Port forwarding/ tunneling : instradare il traffico di specifiche porte attraverso il cnale cifrato (utile,per esempio, per raggiungere un servizio interno) 
+- Trasferimento file: spostare archivi in sicurezza (es.tramite strumenti basati su ssh come SFTP/SCP).
+- Port forwarding/ tunneling : instradare il traffico di specifiche porte attraverso il cnale cifrato (utile,per esempio, per raggiungere un servizio interno) 
 
 ## SSH durante la configurazione github
 
@@ -13,17 +13,17 @@ Il computer utilizzera uan coppia di chiavi crittografice(una pubblica e una pri
 
 **Per chi si occupa di Information Assurance Cybersercurity,SSH è la scelta consigliata perche è lo s standard industriale per le connessioni sicure**
 
--- Generazione/Rilevamento delle chiavi
+- Generazione/Rilevamento delle chiavi
   
 gh auth login controllerà se hai gia una chiave SSH sul tuo Linux(~/.ssh/).Se non c'è, te ne creera una nuova (solitammente di tipo ed25519,molto sicura) e ti chiederà se vuoi proteggerla con uan apssword aggiuntiva(passphrase).
 
--- Caricamento automatico : A differenza del metodo manuale (dove dovresti copiare e incollare la chaive sul sito di GitHub). gh caricherà automaticamente la tua chiave pubblica nel tuo profilo GitHub dopo la verifica nel browser.
+- Caricamento automatico : A differenza del metodo manuale (dove dovresti copiare e incollare la chaive sul sito di GitHub). gh caricherà automaticamente la tua chiave pubblica nel tuo profilo GitHub dopo la verifica nel browser.
 
--- Formato diverso dei repository : Quando clonerai un progetto,l'indirizzo non inizierà più con **https://github.com...** ma avra questo formato : **git@hub.com:tuo-nome/homelab-hardenin.git**.
+- Formato diverso dei repository : Quando clonerai un progetto,l'indirizzo non inizierà più con **https://github.com...** ma avra questo formato : **git@hub.com:tuo-nome/homelab-hardenin.git**.
 
 ## Generare una chiave e configurare manualmente una chiave SSH
 
--- Controlla se hai gia una chiave
+- Controlla se hai gia una chiave
 
 apri il terminale e verifica il contenuto della cartella nascota **.ssh**
 
@@ -31,7 +31,7 @@ apri il terminale e verifica il contenuto della cartella nascota **.ssh**
 
 Se vedi file chiamati id_25519 o id_rsa.pub,hai già una chiave .Se la cartella non esiste o è vuota, procedi al passo successivo.
 
--- Genera una nuova chiave SSH
+- Genera una nuova chiave SSH
 
 Usa l'algoritomo ED25519(lo standard moderno piu sicuro e veloce rispetto al vecchio RSA)
 
@@ -47,11 +47,11 @@ Il sistema ti farà tre domande:
 
  **Ora avrai due fie: id_ed25519(la tua chiave privata ,da non condividere mai) e id_ed25519.pub (la chiave publica).**
 
- -- Creare una nuova chiave con un nome diverso
+ - Creare una nuova chiave con un nome diverso
 
  **ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519_email -C "tua.email@esempio.com"**
 
- -- Cambiare l'etichetta della chiave()
+ - Cambiare l'etichetta della chiave()
 
  **ssh-keygen -c -f ~/.ssh/id_ed25519 -C "nuova.email@esempio.com"**
 
