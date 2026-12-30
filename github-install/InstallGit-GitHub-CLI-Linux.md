@@ -23,8 +23,8 @@
  
 -- Configurare l'identità locale
 
-** git config --global use.name "username"
-   git config --global use.email "tua-email@esempio.com"**
+**git config --global use.name "username"**
+   **git config --global use.email "tua-email@esempio.com"**
 
 -- Collegarsi a github browser dal terminale 
 
@@ -32,10 +32,10 @@
 
 -- Caricare tutto su github
 
-  **git status
-    git add .
-    git commit -m "Aggiunta cartella progetti e primo laboratorio"
-    git push**
+  **git status**
+    **git add .**
+    **git commit -m "Aggiunta cartella progetti e primo laboratorio"**
+    **git push**
 
 -- Aggiungere solo una cartella specifica
   
